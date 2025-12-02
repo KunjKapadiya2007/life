@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --primary-red: #dc2626;
+  --primary-blue: #1e3a8a;
+  --dark-blue: #1e40af;
+}
+
+body {
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Enhanced hover effects and transitions */
+@layer components {
+  .hover-lift {
+    transition: all 300ms ease-in-out;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+  
+  .smooth-transition {
+    transition: all 300ms ease-in-out;
+  }
+  
+  .card-hover {
+    transition: all 300ms ease-in-out;
+  }
+  
+  .card-hover:hover {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    transform: scale(1.05);
+  }
+  
+  .image-hover {
+    transition: transform 500ms ease-in-out;
+  }
+  
+  .image-hover:hover {
+    transform: scale(1.1);
+  }
+  
+  .button-hover {
+    transition: all 300ms ease-in-out;
+  }
+  
+  .button-hover:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    transform: scale(1.05);
+  }
+  
+  .button-hover:active {
+    transform: scale(0.95);
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile menu animation */
+.mobile-menu-enter {
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
